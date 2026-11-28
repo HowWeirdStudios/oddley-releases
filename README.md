@@ -4,6 +4,11 @@
 
 No cloud account, no subscription servers, and no telemetry. Oddley starts completely offline — nothing goes online until you turn on **Allow online services** (which enables daily signed update checks by default, and lets you opt in to price lookups and bank sync).
 
+> **Download:** Get the latest Windows release on the **[Latest release](https://github.com/HowWeirdStudios/oddley-releases/releases/latest)** page — look for `Oddley-<version>.zip` (installer + offline user guide) or `Oddley-<version>-setup.exe` (installer only).
+>
+> *GitHub automatically adds `Source code (zip)` and `Source code (tar.gz)` links to every release page — ignore those. This repository contains no Oddley source code (only installers, release notes, and documentation).*
+
+
 ---
 
 ## About this repository
@@ -15,7 +20,7 @@ This repository hosts the official Windows releases for Oddley:
 - Signed update manifests (`update.json`) and release notes
 - Issue tracking for bug reports and feature requests
 
-Download the latest release from **[Releases](https://github.com/HowWeirdStudios/oddley-releases/releases)**. Oddley's source code is proprietary and kept separately.
+Download the latest release from **[Latest release](https://github.com/HowWeirdStudios/oddley-releases/releases/latest)** (or browse all versions under **[Releases](https://github.com/HowWeirdStudios/oddley-releases/releases)**). Oddley's source code is proprietary and kept separately — GitHub's automatic `Source code (zip)` and `Source code (tar.gz)` links on a release only contain this repository's documentation and can be ignored.
 
 ---
 
