@@ -2,7 +2,7 @@
 
 **Oddley** is a local-first, encrypted personal finance manager for Windows, made by **How Weird Studios, LLC**. It runs on your own computer in its own desktop window, keeping your accounts, transactions, budgets, reports, and settings tucked safely in one encrypted file that only your passphrase opens.
 
-No cloud account, no subscription servers, and no telemetry. Nothing ever leaves your computer unless you turn on online services yourself.
+No cloud account, no subscription servers, and no telemetry. Oddley starts completely offline — nothing goes online until you turn on **Allow online services** (which enables daily signed update checks by default, and lets you opt in to price lookups and bank sync).
 
 ---
 
@@ -45,7 +45,7 @@ Download the latest release from **[Releases](https://github.com/HowWeirdStudios
 
 ## Updating & uninstalling
 
-- **In-app updates:** With **Allow online services** turned on, Oddley can check for new versions under **Settings › Online services › Updates**. Before installing anything, Oddley verifies the Ed25519 signature on `update.json` and the installer's SHA-256 checksum and byte size, locks your data file cleanly, and hands off to the installer.
+- **In-app updates:** With **Allow online services** turned on, Oddley checks for updates once a day after unlock by default — or whenever you click **Check for updates** — under **Settings › Online services › Updates**, where you can also turn automatic checks off. Before installing anything, Oddley verifies the Ed25519 signature on `update.json` and the installer's SHA-256 checksum and byte size, locks your data file cleanly, and hands off to the installer.
 - **Manual updates:** Download the newer installer and run it over the old one. Your data files, backups, and settings stay right where they are.
 - **Multi-PC reminder:** Update every PC that shares a data file. Once a newer version opens a data file, older versions cannot open it.
 - **Uninstalling:** Remove Oddley from Windows **Settings › Apps**. Uninstalling removes the program only — your data files, backups, and settings stay untouched.
