@@ -1,0 +1,59 @@
+name: Bug report
+description: Report a problem or unexpected behavior in Oddley
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy reminder:** Never attach real financial databases, backups, passphrases, recovery keys, or account numbers.
+        Oddley's log files (`oddley.log` and `startup-error.txt`, shown in **? › About Oddley**) never contain financial data and are safe to share.
+  - type: input
+    id: version
+    attributes:
+      label: Oddley version
+      description: Found under **? › About Oddley** or at the bottom of the unlock screen.
+      placeholder: e.g. 0.8.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows_version
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug or unexpected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we trigger this?
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log output (optional)
+      description: Relevant lines from `oddley.log` or `startup-error.txt`, if any.
+      render: text
+    validations:
+      required: false

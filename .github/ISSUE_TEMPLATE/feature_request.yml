@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an idea or improvement for Oddley
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do, or what problem does this solve?
+      description: Describe the workflow or frustration you're running into.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How do you imagine it working?
+      description: Optional — any thoughts on how you'd expect it to behave.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else to add?
+    validations:
+      required: false

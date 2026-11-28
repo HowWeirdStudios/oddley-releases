@@ -1,0 +1,99 @@
+ODDLEY END USER LICENSE AGREEMENT
+
+Copyright (c) 2026 How Weird Studios, LLC. All rights reserved.
+Effective: November 27, 2026
+
+This End User License Agreement ("Agreement") is between you and How Weird
+Studios, LLC ("we", "us"). It covers the Oddley software, its installer, its
+documentation and any updates we provide (together, the "Software"). By
+installing or using the Software, you agree to this Agreement. If you don't
+agree, don't install or use it.
+
+1. LICENSE
+We grant you a limited, non-exclusive, non-transferable, revocable license to
+install and use the Software on computers you own or control, for managing your
+own, your household's, or your own business's finances. The Software is
+licensed, not sold. We keep all rights not expressly granted to you here.
+
+2. RESTRICTIONS
+You may not, and may not let anyone else:
+  a. copy the Software, except as needed to install and use it under this
+     Agreement, or to keep a backup copy of the installer;
+  b. sell, rent, lease, lend, sublicense, distribute or otherwise make the
+     Software available to anyone else;
+  c. reverse engineer, decompile, disassemble or try to work out the Software's
+     source code, except where the law gives you that right despite this
+     restriction;
+  d. modify the Software or make works based on it;
+  e. remove or change any copyright notice, trademark or other notice in the
+     Software; or
+  f. use the Software to provide services to others, such as bookkeeping for
+     clients.
+
+3. YOUR DATA
+Oddley keeps your financial data in an encrypted file on your own computers, or
+in a folder you choose to sync. We don't collect, receive or store your
+financial data. You are responsible for that data, including keeping backups,
+and we aren't responsible for any third-party sync or cloud storage service you
+use with it.
+
+4. YOUR PASSPHRASE AND RECOVERY KEY
+Your data can be opened only with your passphrase or your recovery key. We don't
+have them and can't recover them. If you lose both, your data can't be opened by
+anyone, including us. You are responsible for keeping them safe.
+
+5. ONLINE SERVICES
+Some features, such as connecting to your bank or looking up security prices,
+use services run by other companies. They work only when you turn on "Allow
+online services" and provide your own account or keys for them. Those services
+are governed by their own terms and privacy policies, not by this Agreement, and
+we aren't responsible for them, for their availability, or for the accuracy of
+what they provide.
+
+6. NOT FINANCIAL, TAX OR LEGAL ADVICE
+The Software is a tool for recording and organizing your own information. Its
+reports, budgets, tax summaries and other figures are not financial, investment,
+tax or legal advice. Check anything that matters with a qualified professional,
+and against your official statements and records.
+
+7. UPDATES
+We may provide updates, but we aren't obliged to. An update may change or remove
+features. This Agreement covers any update we provide unless the update comes
+with different terms. Future versions or features may require a paid license.
+Once a newer version has opened your data file, older versions may not be able
+to open it.
+
+8. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, TITLE OR NON-INFRINGEMENT. WE DON'T WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE OR UNINTERRUPTED, THAT IT WILL CALCULATE CORRECTLY, OR THAT IT WILL NOT LOSE OR DAMAGE DATA.
+
+9. LIMITATION OF LIABILITY
+TO THE FULLEST EXTENT THE LAW ALLOWS, WE WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, SAVINGS OR MONEY, OR FOR ANY FINANCIAL DECISION YOU MAKE, ARISING FROM OR RELATED TO THE SOFTWARE, EVEN IF WE HAVE BEEN TOLD SUCH DAMAGES ARE POSSIBLE. OUR TOTAL LIABILITY FOR ALL CLAIMS RELATED TO THE SOFTWARE WILL NOT EXCEED THE AMOUNT YOU PAID FOR IT, OR US$10 IF YOU PAID NOTHING.
+
+Some places don't allow these exclusions or limits, so some of them may not apply to you.
+
+10. TERMINATION
+This Agreement remains in effect until terminated. It ends automatically if you
+break any of its terms. You may end it at any time by uninstalling the Software.
+When it ends, you must stop using the Software and delete all copies of it. Your
+data file remains yours. Sections 3, 4, 5, 6, 8, 9, 10, 11 and 12 continue after
+this Agreement ends.
+
+11. THIRD-PARTY COMPONENTS
+The Software includes open-source components that are licensed under their own
+terms. Those terms apply to those components, and nothing in this Agreement
+limits your rights under them. Their license notices are listed in
+THIRD-PARTY-LICENSES.txt in the folder where the Software is installed.
+
+12. GENERAL
+This Agreement is governed by the laws of the State of Texas, United States of
+America, without regard to its conflict-of-law rules. Any dispute arising out of
+this Agreement will be brought exclusively in the state or federal courts
+located in Dallas County, Texas, and you consent to their jurisdiction. You
+agree to comply with applicable U.S. and local export control laws and not use
+or export the Software where prohibited by law. If any part of this Agreement
+can't be enforced, the rest still applies. Not enforcing a term isn't a waiver
+of it. This is the entire agreement between you and us about the Software, and
+replaces any earlier understanding about it. You may not transfer this
+Agreement; we may transfer it to anyone who takes over the Software.
+
+Questions about this Agreement: howweirdstudios@gmail.com.

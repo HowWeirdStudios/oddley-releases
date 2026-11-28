@@ -1,1 +1,59 @@
-# oddley-releases
+# Oddley
+
+**Oddley** is a local-first, encrypted personal finance manager for Windows, made by **How Weird Studios, LLC**. It runs on your own computer in its own desktop window, keeping your accounts, transactions, budgets, reports, and settings tucked safely in one encrypted file that only your passphrase opens.
+
+No cloud account, no subscription servers, and no telemetry. Nothing ever leaves your computer unless you turn on online services yourself.
+
+---
+
+## About this repository
+
+This repository hosts the official Windows releases for Oddley:
+
+- Compiled installers (`Oddley-<version>-setup.exe`)
+- Release packages with the offline user guide (`Oddley-<version>.zip`)
+- Signed update manifests (`update.json`) and release notes
+- Issue tracking for bug reports and feature requests
+
+Download the latest release from **[Releases](https://github.com/HowWeirdStudios/oddley-releases/releases)**. Oddley's source code is proprietary and kept separately.
+
+---
+
+## What Oddley does
+
+- **Encrypted & local-first:** Your data lives in an SQLCipher-encrypted database unlocked only with your passphrase or a one-time recovery key (never stored electronically). Rotate your encryption keys anytime, make encrypted backups whenever you like (with notes so you know which is which) or automatically when locking, and restore any backup straight from the app or the unlock screen.
+- **Use across multiple PCs:** Keep your data file in any cloud-synced folder (such as Google Drive, OneDrive, or Dropbox) and open it on any of your computers — one PC at a time, guarded by a checkout lock so two machines never step on each other.
+- **Accounts & registers:** Track checking, savings, credit card, cash, investment (detailed transaction tracking or simple statement snapshots), asset, and liability accounts. Enter and edit inline in a register with running balances, monthly groups, a today line, a live summary strip, customizable columns, widths, row heights, and a second-line memo option, plus bulk actions across multiple rows, splits, and linked two-sided transfers.
+- **Search & filtering:** Search inside a single register or across every account at once by payee, memo, check number, category, amount, date range, cleared status, security, or investment action — and export the matching list to CSV.
+- **Categories, budgets & reports:** Organize income and spending up to five levels deep with Essential/Discretionary labels, tax-related tags, category merging, and a Tidy up screen for spotting duplicates and unused entries. Plan with multiple budgets (monthly or yearly targets, rollover, and Fill from history), and explore Spending (by category or need), Income vs. expense, Net worth, Portfolio, and Realized gains reports with drill-down to transactions, period comparisons, saved setups, CSV export, and printing.
+- **Reconciling & recurring:** Reconcile accounts against bank or card statements — or against a synced bank balance — with progress saved across sessions, reconcile reminders, and undo for the latest reconciliation. Set up recurring bills, paychecks, and transfers to enter automatically on unlock or wait for review, preview projected balances in the register, and accept suggested schedules from your history.
+- **Import & export:** Bring in **QIF**, **OFX**, **QFX**, **CSV**, and Oddley's own full data export through a guided review with duplicate detection, transfer pairing, and full undo. Export transactions as CSV or QIF, save a full JSON archive, or generate an annual Tax summary.
+- **Optional online services (off by default):** Turn on **Allow online services** under **Settings › Online services** if you want to fetch end-of-day security prices (using your own Tiingo API token), sync bank transactions (via Plaid, always held for your review before reaching a register), or check for signed app updates.
+- **Themes & appearance:** Choose Light, Dark, or System mode, pick from five built-in themes (**Default**, **High contrast**, **Harbor**, **Meadow**, and **Hearth**), and customize register, account, and chart colors with built-in contrast warnings. Your appearance travels in your data file, so every PC looks and feels the same.
+
+---
+
+## Installing on Windows
+
+- **Requirements:** Windows 11 or recent Windows 10 (64-bit) with **Microsoft Edge WebView2** (already built into Windows 11 and recent Windows 10; if it's missing, the installer will let you know and point you to Microsoft's download).
+- **Download:** Grab `Oddley-<version>.zip` from the **[Releases](https://github.com/HowWeirdStudios/oddley-releases/releases)** page (it includes `Oddley-<version>-setup.exe` and `Oddley-user-guide.html`), or download `Oddley-<version>-setup.exe` directly.
+- **No admin rights needed:** The installer installs just for your Windows user account.
+- **Windows SmartScreen notice:** Because the installer isn't yet signed with a code-signing certificate, Windows may show *"Windows protected your PC"*. Choose **More info**, then **Run anyway**.
+- **User guide:** The full guide ships inside the `.zip` as `Oddley-user-guide.html`, gets added to your Start menu as **Oddley user guide**, and lives inside the app under **? › User guide**.
+
+---
+
+## Updating & uninstalling
+
+- **In-app updates:** With **Allow online services** turned on, Oddley can check for new versions under **Settings › Online services › Updates**. Before installing anything, Oddley verifies the Ed25519 signature on `update.json` and the installer's SHA-256 checksum and byte size, locks your data file cleanly, and hands off to the installer.
+- **Manual updates:** Download the newer installer and run it over the old one. Your data files, backups, and settings stay right where they are.
+- **Multi-PC reminder:** Update every PC that shares a data file. Once a newer version opens a data file, older versions cannot open it.
+- **Uninstalling:** Remove Oddley from Windows **Settings › Apps**. Uninstalling removes the program only — your data files, backups, and settings stay untouched.
+
+---
+
+## Feedback, security & license
+
+- **Bugs & feature ideas:** Open an issue on **[Issues](https://github.com/HowWeirdStudios/oddley-releases/issues)**. Please **never** post real financial data files, backups, passphrases, recovery keys, or account numbers in an issue.
+- **Security vulnerabilities:** Please report security issues privately — see [`SECURITY.md`](SECURITY.md).
+- **License:** Oddley is licensed under [`EULA.txt`](EULA.txt). Copyright © 2026 How Weird Studios, LLC. All rights reserved.
