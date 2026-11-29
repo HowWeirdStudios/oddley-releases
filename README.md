@@ -1,10 +1,12 @@
 # Oddley
 
-**Oddley** is a local-first, encrypted personal finance manager for Windows, made by **How Weird Studios, LLC**. It runs on your own computer in its own desktop window, keeping your accounts, transactions, budgets, reports, and settings tucked safely in one encrypted file that only your passphrase opens.
+**Oddley** is a local-first, encrypted personal finance manager for Windows and Linux, made by **How Weird Studios, LLC**. It runs on your own computer in its own desktop window, keeping your accounts, transactions, budgets, reports, and settings tucked safely in one encrypted file that only your passphrase opens.
 
 No cloud account, no subscription servers, and no telemetry. Oddley starts completely offline — nothing goes online until you turn on **Allow online services** (which enables daily signed update checks by default, and lets you opt in to price lookups and bank sync).
 
-> **Download:** Get the latest Windows release on the **[Latest release](https://github.com/HowWeirdStudios/oddley-releases/releases/latest)** page — look for `Oddley-<version>.zip` (installer + offline user guide) or `Oddley-<version>-setup.exe` (installer only).
+> **Download:** Get the latest release on the **[Latest release](https://github.com/HowWeirdStudios/oddley-releases/releases/latest)** page:
+> - **Windows:** `Oddley-<version>.zip` (installer + offline user guide) or `Oddley-<version>-setup.exe` (installer only)
+> - **Linux (x86_64):** `Oddley-<version>-linux-x64.tar.gz` (per-user `install.sh` + offline user guide)
 >
 > *GitHub automatically adds `Source code (zip)` and `Source code (tar.gz)` links to every release page — ignore those. This repository contains no Oddley source code (only installers, release notes, and documentation).*
 
@@ -13,10 +15,10 @@ No cloud account, no subscription servers, and no telemetry. Oddley starts compl
 
 ## About this repository
 
-This repository hosts the official Windows releases for Oddley:
+This repository hosts the official Windows and Linux releases for Oddley:
 
-- Compiled installers (`Oddley-<version>-setup.exe`)
-- Release packages with the offline user guide (`Oddley-<version>.zip`)
+- Compiled Windows installers (`Oddley-<version>-setup.exe`) and Windows release zips (`Oddley-<version>.zip`)
+- Compiled Linux x86_64 bundles (`Oddley-<version>-linux-x64.tar.gz`) with per-user `install.sh` and the offline user guide
 - Signed update manifests (`update.json`) and release notes
 - Issue tracking for bug reports and feature requests
 
@@ -48,12 +50,27 @@ Download the latest release from **[Latest release](https://github.com/HowWeirdS
 
 ---
 
+## Installing on Linux
+
+- **Requirements:** 64-bit Linux (`x86_64`, glibc 2.35+ — Ubuntu 22.04+, Debian 12+, Fedora, Arch, openSUSE) with system **GTK 3** and **WebKitGTK** (`4.1` or `4.0`). Most desktop installs already have them; if not, `install.sh` prints the exact package command for your distro.
+- **Download & install:** Grab `Oddley-<version>-linux-x64.tar.gz` from the **[Releases](https://github.com/HowWeirdStudios/oddley-releases/releases)** page, unpack it (`tar -xzf Oddley-<version>-linux-x64.tar.gz`), and run `./install.sh` inside the extracted folder.
+- **No `sudo` needed:** Installs just for your user into `~/.local/opt/oddley`, links `~/.local/bin/oddley`, and adds **Oddley** and **Oddley user guide** to your applications menu (and optionally your Desktop).
+- **User guide:** Included in the archive as `Oddley-user-guide.html`, added to your applications menu as **Oddley user guide**, and available inside the app under **? › User guide**.
+
+---
+
 ## Updating & uninstalling
 
 - **In-app updates:** With **Allow online services** turned on, Oddley checks for updates once a day after unlock by default — or whenever you click **Check for updates** — under **Settings › Online services › Updates**, where you can also turn automatic checks off. Before installing anything, Oddley verifies the Ed25519 signature on `update.json` and the installer's SHA-256 checksum and byte size, locks your data file cleanly, and hands off to the installer.
-- **Manual updates:** Download the newer installer and run it over the old one. Your data files, backups, and settings stay right where they are.
+- **Manual updates:**
+  - **Windows:** Download the newer installer and run it over the old one.
+  - **Linux:** Download and unpack the newer `.tar.gz`, then run `./install.sh`.
+  Your data files, backups, and settings stay right where they are.
 - **Multi-PC reminder:** Update every PC that shares a data file. Once a newer version opens a data file, older versions cannot open it.
-- **Uninstalling:** Remove Oddley from Windows **Settings › Apps**. Uninstalling removes the program only — your data files, backups, and settings stay untouched.
+- **Uninstalling:**
+  - **Windows:** Remove Oddley from Windows **Settings › Apps**.
+  - **Linux:** Run `~/.local/opt/oddley/uninstall.sh`.
+  Uninstalling removes the program only — your data files, backups, and settings stay untouched.
 
 ---
 
